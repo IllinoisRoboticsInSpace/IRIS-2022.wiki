@@ -1,0 +1,16 @@
+# Developer Setup for IRIS
+## Installing Linux
+- Option 1(simplest): Use Virtualbox or VMWare
+  - Download VM Software for your OS: 
+    - [Oracle VM VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+    - [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html)
+  - Install with default settings
+  - Download the [Ubuntu 20.04 ISO](https://ubuntu.com/download/desktop)
+  - Create a new virtual machine with 64-bit Ubuntu Linux
+- Option 2(tricky): Dual boot into Ubuntu
+## Installing required software
+- ROS2 Galactic for Ubuntu: [Install ROS 2 via Debian Packages](https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Debians.html)
+- `git`, a version control system: [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+  - Create and [add SSH Key](https://docs.github.com/en/enterprise-server@3.0/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)(optional)
+- `colcon`, the ROS2 build tool: `sudo apt install python3-colcon-common-extensions`
+- `rosdep`, the ROS dependency management tool: [Install rosdep](https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Binary.html#installing-and-initializing-rosdep)
