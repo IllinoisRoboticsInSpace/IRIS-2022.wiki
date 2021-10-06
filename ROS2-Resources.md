@@ -5,3 +5,5 @@
 ### Building and Managing Packages
 - https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html#pypubsub
 - https://docs.ros.org/en/galactic/Tutorials/Workspace/Creating-A-Workspace.html?highlight=rosdep
+### Simulation 
+- Good example project: https://automaticaddison.com/how-to-simulate-a-robot-using-gazebo-and-ros-2/
