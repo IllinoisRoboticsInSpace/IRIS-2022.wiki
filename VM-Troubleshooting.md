@@ -16,4 +16,4 @@ ROS2 RealSense Wrapper in Ubuntu VM MUST build from source using https://github.
 > sudo apt purge ros-galactic-realsense2-camera-msgs<br>
 > sudo apt purge ros-galactic-librealsense2
 
-Use commands for appropriate version. Then rebuild the ROS2 wrapper from source, NOT the ROS distribution. When step 5 (**colcon build**) fails, use **sudo apt install librealsense2-dev** and rerun **colcon build**.
+Use commands for appropriate version. Then rebuild the ROS2 wrapper from source, NOT the ROS distribution. When step 5 (`colcon build`) fails, use `sudo apt install librealsense2-dev` and rerun `colcon build`.
