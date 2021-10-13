@@ -14,3 +14,7 @@
   - Create and [add SSH Key](https://docs.github.com/en/enterprise-server@3.0/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)(optional)
 - `colcon`, the ROS2 build tool: `sudo apt install python3-colcon-common-extensions`
 - `rosdep`, the ROS dependency management tool: [Install rosdep](https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Binary.html#installing-and-initializing-rosdep)
+## Environment Setup
+- `~./bashrc` Updates so you don't have to source setup files each time
+  - `echo 'source /opt/ros/galactic/setup.bash' >> ~/.bashrc`
+
