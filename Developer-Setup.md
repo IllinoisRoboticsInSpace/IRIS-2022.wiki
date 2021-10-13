@@ -3,7 +3,7 @@
 - Option 1(simplest): Use Virtualbox or VMWare
   - Download VM Software for your OS: 
     - [Oracle VM VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-    - [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html)
+    - [VMWare (Recommended)](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html)
   - Install with default settings
   - Download the [Ubuntu 20.04 ISO](https://ubuntu.com/download/desktop)
   - Create a new virtual machine with 64-bit Ubuntu Linux
