@@ -1,0 +1,24 @@
+## Installing ROS2 RealSense Wrapper
+Refer to below and [this forum post](https://github.com/IntelRealSense/realsense-ros/issues/2068#issuecomment-918812871) for troubleshooting.
+
+ROS2 RealSense Wrapper in Ubuntu VM MUST build from source using https://github.com/IntelRealSense/realsense-ros/tree/ros2. If you did not do this, and you are experiencing errors, run:
+> #for foxy<br>
+> sudo apt purge ros-foxy-realsense2-camera<br>
+> sudo apt purge ros-foxy-realsense2-camera-msgs<br>
+> sudo apt purge ros-foxy-librealsense2<br><br>
+> #for galactic<br>
+> sudo apt purge ros-galactic-realsense2-camera<br>
+> sudo apt purge ros-galactic-realsense2-camera-msgs<br>
+> sudo apt purge ros-galactic-librealsense2
+
+Use commands for appropriate version. Then rebuild the ROS2 wrapper from source, NOT the ROS distribution. When step 5 (`colcon build`) fails, use `sudo apt install librealsense2-dev` and rerun `colcon build`.
+
+For convenience until you add the source path to the bash: `. install/local_setup.bash`
+
+## Visualizing in RVIZ2
+* Run `ros2 launch realsense2_camera rs_launch.py` to start the camera node.
+* In a new terminal, launch RVIZ2.
+* Under 'Global Options', set 'Fixed Frame' to `camera_link`.
+* Select the Add button and switch to the tab 'By topic'.
+* Select the module you want to add under your desired topic name.
+* If the data is not coming through, ensure that the Reliability Policy is the same as the camera node using a new terminal (`ros2 topic info -v topic_name`).
