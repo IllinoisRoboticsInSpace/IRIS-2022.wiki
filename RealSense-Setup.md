@@ -1,7 +1,7 @@
 ## Installing ROS2 RealSense Wrapper
-Refer to below and [this forum post](https://github.com/IntelRealSense/realsense-ros/issues/2068#issuecomment-918812871) for troubleshooting.
+ROS2 RealSense Wrapper in Ubuntu VM MUST build from source, NOT the ROS distribution, using https://github.com/IntelRealSense/realsense-ros/tree/ros2.<br>
 
-ROS2 RealSense Wrapper in Ubuntu VM MUST build from source using https://github.com/IntelRealSense/realsense-ros/tree/ros2. If you did not do this, and you are experiencing errors, run:
+If you did not do this, and you are experiencing errors, run:
 > #for foxy<br>
 > sudo apt purge ros-foxy-realsense2-camera<br>
 > sudo apt purge ros-foxy-realsense2-camera-msgs<br>
@@ -11,7 +11,7 @@ ROS2 RealSense Wrapper in Ubuntu VM MUST build from source using https://github.
 > sudo apt purge ros-galactic-realsense2-camera-msgs<br>
 > sudo apt purge ros-galactic-librealsense2
 
-Use commands for appropriate version. Then rebuild the ROS2 wrapper from source, NOT the ROS distribution. When step 5 (`colcon build`) fails, use `sudo apt install librealsense2-dev` and rerun `colcon build`.
+Use commands for appropriate version. Then rebuild the ROS2 wrapper from source. When step 5 (`colcon build`) fails, use `sudo apt install librealsense2-dev` and rerun `colcon build`. Refer to [this forum post](https://github.com/IntelRealSense/realsense-ros/issues/2068#issuecomment-918812871) for more details.
 
 For convenience until you add the source path to the bash: `. install/local_setup.bash`
 
