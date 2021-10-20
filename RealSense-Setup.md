@@ -22,3 +22,7 @@ For convenience until you add the source path to the bash: `. install/local_setu
 * Select the Add button and switch to the tab 'By topic'.
 * Select the module you want to add under your desired topic name.
 * If the data is not coming through, ensure that the Reliability Policy is the same as the camera node using a new terminal (`ros2 topic info -v topic_name`).
+
+Useful Links:<br>
+[Data Display with RVIZ2](https://www.stereolabs.com/docs/ros2/rviz2/)<br>
+[Adding Video Capture in RVIZ2](https://www.stereolabs.com/docs/ros2/video/#video-with-rviz)
