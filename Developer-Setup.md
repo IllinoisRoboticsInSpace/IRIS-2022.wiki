@@ -16,9 +16,9 @@
 - `colcon`, the ROS2 build tool: `sudo apt install python3-colcon-common-extensions`
 - `rosdep`, the ROS dependency management tool: [Install rosdep](https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Binary.html#installing-and-initializing-rosdep)
 ## Environment Setup
-- `~./bashrc` Updates so you don't have to source setup files each time
+- `~/.bashrc` Updates so you don't have to source setup files each time
   - Adding setup script for apt-installed ROS packages: \
     `echo 'source /opt/ros/galactic/setup.bash' >> ~/.bashrc`
   - Adding setup script for custom ROS packages in your colcon workspace: \
-    `echo 'source ~/colcon_ws/install/setup.bash`
+    `echo 'source ~/colcon_ws/install/setup.bash' >> ~/.bashrc`
 
