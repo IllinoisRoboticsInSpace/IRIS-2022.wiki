@@ -20,5 +20,6 @@
   - Adding setup script for apt-installed ROS packages: \
     `echo 'source /opt/ros/galactic/setup.bash' >> ~/.bashrc`
   - Adding setup script for custom ROS packages in your colcon workspace: \
-    `echo 'source ~/colcon_ws/install/setup.bash' >> ~/.bashrc`
+    `echo 'source ~/colcon_ws/install/setup.bash' >> ~/.bashrc` \
+    _Note: You will still have to source the `install/setup.bash` script each time you build to ensure the package is updated_
 
