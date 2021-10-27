@@ -8,3 +8,6 @@
 ### Simulation 
 - Good example tutorial for making launch files and model sdf's: https://automaticaddison.com/how-to-simulate-a-robot-using-gazebo-and-ros-2/
 - Example project for simulating a moon environment: https://github.com/FlaSpaceInst/ezrassor_sim_gazebo
+- Building Rover Skid Steer Model
+  - Example Project: https://github.com/bunchofcoders/basic_bocbot/tree/gazebo_bringup
+  - Plugin Notes: https://github.com/ros-simulation/gazebo_ros_pkgs/wiki/ROS-2-Migration:-Skid-Steer-drive
