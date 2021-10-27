@@ -6,6 +6,7 @@
 - https://docs.ros.org/en/galactic/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html#pypubsub
 - https://docs.ros.org/en/galactic/Tutorials/Workspace/Creating-A-Workspace.html?highlight=rosdep
 ### Simulation 
+- SDF Format Specs: http://sdformat.org/spec
 - Good example tutorial for making launch files and model sdf's: https://automaticaddison.com/how-to-simulate-a-robot-using-gazebo-and-ros-2/
 - Example project for simulating a moon environment: https://github.com/FlaSpaceInst/ezrassor_sim_gazebo
 - Building Rover Skid Steer Model
