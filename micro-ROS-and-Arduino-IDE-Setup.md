@@ -21,3 +21,5 @@ YOU MUST RESTART THE VM INSTEAD OF LOGGING IN AND OUT FOR THE CHANGES TO TAKE PL
 * Follow this link to download micro-ROS and create a publisher subscriber: https://micro.ros.org/docs/tutorials/core/first_application_linux/
 ## Teensy with micro-ROS
 * Follow this link to patch the Arduino to support micro-ROS library: https://github.com/micro-ROS/micro_ros_arduino/tree/foxy
+* To find the folder with `platform.txt` for SAM boards, go to Home -> .arduino15 -> packages -> hardware -> sam 
+* Follow the instructions at the end of this page to make the Arduino publish to a topic and read the messages on your computer: https://micro.ros.org/docs/tutorials/core/teensy_with_arduino/
