@@ -17,7 +17,7 @@ For convenience until you add the source path to the bash: `. install/local_setu
 
 ## Visualizing in RVIZ2
 * Run `ros2 launch realsense2_camera rs_launch.py` to start the camera node.
-* In a new terminal, launch RVIZ2.
+* In a new terminal, launch RVIZ2: `ros2 run rviz2 rviz2`
 * Under 'Global Options', set 'Fixed Frame' to `camera_link`.
 * Select the Add button and switch to the tab 'By topic'.
 * Select the module you want to add under your desired topic name.
