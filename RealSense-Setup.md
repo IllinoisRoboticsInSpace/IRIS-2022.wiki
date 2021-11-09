@@ -23,6 +23,26 @@ For convenience until you add the source path to the bash: `. install/local_setu
 * Select the module you want to add under your desired topic name.
 * If the data is not coming through, ensure that the Reliability Policy is the same as the camera node using a new terminal (`ros2 topic info -v topic_name`).
 
+List of Published Topics:
+The published topics differ according to the device and parameters. After running the above command with D435i attached, the following list of topics will be available (This is a partial list. For full one type rostopic list):
+
+* /camera/color/camera_info
+* /camera/color/image_raw
+* /camera/depth/camera_info
+* /camera/depth/image_rect_raw
+* /camera/extrinsics/depth_to_color
+* /camera/extrinsics/depth_to_infra1
+* /camera/extrinsics/depth_to_infra2
+* /camera/infra1/camera_info
+* /camera/infra1/image_rect_raw
+* /camera/infra2/camera_info
+* /camera/infra2/image_rect_raw
+* /camera/gyro/imu_info
+* /camera/gyro/sample
+* /camera/accel/imu_info
+* /camera/accel/sample
+* /diagnostics
+
 Useful Links:<br>
 [Data Display with RVIZ2](https://www.stereolabs.com/docs/ros2/rviz2/)<br>
 [Adding Video Capture in RVIZ2](https://www.stereolabs.com/docs/ros2/video/#video-with-rviz)
