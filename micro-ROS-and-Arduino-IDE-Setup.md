@@ -25,3 +25,8 @@ YOU MUST RESTART THE VM INSTEAD OF LOGGING IN AND OUT FOR THE CHANGES TO TAKE PL
 * Follow this link to patch the Arduino to support micro-ROS library: https://github.com/micro-ROS/micro_ros_arduino/tree/foxy
 * To find the folder with `platform.txt` for SAM boards, go to `~/.arduino15/packages/hardware/sam/1.6.12`
 * Follow the instructions at the end of this page to make the Arduino publish to a topic and read the messages on your computer: https://micro.ros.org/docs/tutorials/core/teensy_with_arduino/
+## Testing the Install
+* Upload the `micro-ros_publisher` example file to the arduino
+* Terminal #1(Run the micro-ros agent to translate arduino serial to ros msgs): `ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyACM0`
+* Terminal #2(View the arduino's published messages): `ros2 topic echo micro_ros_arduino_node_publisher`
+* Make sure you see increasing numbers printing out when listening to the topic
