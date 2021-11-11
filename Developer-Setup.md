@@ -22,4 +22,20 @@
   - Adding setup script for custom ROS packages in your colcon workspace: \
     `echo 'source ~/colcon_ws/install/setup.bash' >> ~/.bashrc` \
     _Note: You will still have to source the `install/setup.bash` script each time you build to ensure the package is updated_
-
+  - Making it easier to `colcon build` and `source ./install/setup.bash` with a custom bash function
+      ```
+	function build() {
+	  if [ $# == 0 ]; then
+	    echo "colcon build"
+	    colcon build
+	  else 
+	     echo "colcon build --packages-select" $@
+	    colcon build --packages-select $@
+	  fi
+	  echo "Sourcing install/setup.bash"
+	  source ./install/setup.bash
+	}
+      ```
+    - Usage
+      - `build` → `colcon build`
+      - `build <pkg_names>` → `colcon build --packages_select <pkg_names>`
