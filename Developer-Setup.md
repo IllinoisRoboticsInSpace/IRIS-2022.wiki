@@ -36,6 +36,6 @@
 	  source ./install/setup.bash
 	}
       ```
-    - Usage
+    - Usage when inside a colcon workspace
       - `build` → `colcon build`
       - `build <pkg_names>` → `colcon build --packages_select <pkg_names>`
