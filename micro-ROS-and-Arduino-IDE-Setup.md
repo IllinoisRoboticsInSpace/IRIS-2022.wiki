@@ -1,7 +1,7 @@
 # Arduino IDE Setup
 ## Install
 * Download the Arduino Software from here: https://www.arduino.cc/en/software
-* Extract the folder and run the `install.sh` script
+* Extract the folder and run the `install.sh` script (use `sudo` if you get a permission error)
 
 ## Configuring for the Arduino Due
 * Follow this link to download the Due Board: https://www.arduino.cc/en/Guide/Cores
