@@ -15,7 +15,17 @@
 * Make sure the onboard LED on the arduino is blinking
 * If you run into an error that says there is an error opening a serial port, follow the instructions at the bottom of this page: https://www.arduino.cc/en/guide/linux. 
 YOU MUST RESTART THE VM INSTEAD OF LOGGING IN AND OUT FOR THE CHANGES TO TAKE PLACE
-
+***
+# Sabertooth Library setup
+In order to control the motors on our robot, the arduino needs to interact with the sabertooth motor controller using a special library.
+## Install
+* Download the zip file for "Arduino Libraries for SyRen/Sabertooth Serial" from: https://www.dimensionengineering.com/info/arduino
+* Extract the zip file and then copy the subfolders into your arduino IDE's libraries folder
+  * For windows the folder is usually in `Documents/Arduino/libraries`
+  * For linux the folder is usually in `~/Arduino/libraries`
+## Testing the install
+* Open the Arduino IDE and try uploading one of the example Sabertooth sketches
+* More documentation can be found from the dimension engineering website link above and from links in the example code
 ***
 
 # micro-ROS Setup
