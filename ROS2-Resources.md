@@ -8,6 +8,7 @@
 - ROS Client Library for Python Docs: https://docs.ros2.org/latest/api/rclpy/index.html
 ### Simulation 
 - SDF Format Specs: http://sdformat.org/spec
+- ROS2 Migration Examples: https://github.com/ros-simulation/gazebo_ros_pkgs/wiki
 - Good example tutorial for making launch files and model sdf's: https://automaticaddison.com/how-to-simulate-a-robot-using-gazebo-and-ros-2/
 - Example project for simulating a moon environment: https://github.com/FlaSpaceInst/ezrassor_sim_gazebo
 - Building Rover Skid Steer Model
