@@ -19,6 +19,10 @@
   - OR Create and [add SSH Key](https://docs.github.com/en/enterprise-server@3.0/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 - `colcon`, the ROS2 build tool: `sudo apt install python3-colcon-common-extensions`
 - `rosdep`, the ROS dependency management tool: [Install rosdep](https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Binary.html#installing-and-initializing-rosdep)
+- (Optional) [VSCode](https://code.visualstudio.com/download)
+  - Download `.deb` file
+  - Double click on the downloaded file and select install from the ubuntu software pop up window
+  - Typing `code .` in the terminal will open vscode in your current folder directory
 ## Environment Setup
 - `~/.bashrc` Updates so you don't have to source setup files each time
   - Adding setup script for apt-installed ROS packages: \
