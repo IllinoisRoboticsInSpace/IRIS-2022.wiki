@@ -1,4 +1,5 @@
 # Developer Setup for IRIS
+_Update: Download our dropbox vm with everything pre-installed if you want to skip most of these steps_
 ## Installing Linux
 - Option 1(simplest): Use Virtualbox or VMWare
   - Download VM Software for your OS: 
