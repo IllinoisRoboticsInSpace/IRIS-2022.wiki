@@ -11,7 +11,8 @@
     - Realsense ROS Package
     - Intel Realsense SDK + Viewer
 4. Clone this repo and set it up
-5. (Optional) Download the arm64 debian for [VSCode](https://code.visualstudio.com/#alt-downloads)
+5. Choose a matching Domain ID to communicate between devices(`export ROS_DOMAIN_ID=1`)
+6. (Optional) Download the arm64 debian for [VSCode](https://code.visualstudio.com/#alt-downloads)
 # Isaac ROS GEMs
 - [Docs](https://developer.nvidia.com/isaac-ros-gems)
 - Tutorial: https://github.com/rbonghi/isaac_ros_tutorial
