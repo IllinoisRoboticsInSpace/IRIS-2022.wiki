@@ -9,7 +9,7 @@
     - Intel Realsense SDK + Viewer
 4. Clone this repo and set it up
 # Isaac ROS GEMs
-- [Docs](https://developer.nvidia.com/isaac-ros-gems): 
+- [Docs](https://developer.nvidia.com/isaac-ros-gems)
 - Tutorial: https://github.com/rbonghi/isaac_ros_tutorial
 - Shows how to setup up docker and run some visual odometry code for the realsense
 - Example for ci/cd
