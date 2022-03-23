@@ -2,12 +2,16 @@
 1. Flash an SD card(64gb+) with the Unofficial Ubuntu 20 JetPack Image from: https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image
     - Remove Unwanted apps to get more space
         - Ex. `sudo apt purge teamviewer`
+    - Default Login Info:
+        - User: jetson
+        - Password: jetson
 2. Install ROS2 (https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Debians.html)
     - You might come across an package signature issue which this might solve: https://answers.ros.org/question/379190/apt-update-signatures-were-invalid-f42ed6fbab17c654/
 3. Install Realsense dependencies
     - Realsense ROS Package
     - Intel Realsense SDK + Viewer
 4. Clone this repo and set it up
+5. (Optiona) Download the arm64 debian for [VSCode](https://code.visualstudio.com/#alt-downloads)
 # Isaac ROS GEMs
 - [Docs](https://developer.nvidia.com/isaac-ros-gems)
 - Tutorial: https://github.com/rbonghi/isaac_ros_tutorial
