@@ -19,7 +19,10 @@ _Update: Download our dropbox vm with everything pre-installed if you want to sk
     - When you git push/clone/pull on private repo, type in your github username then paste your PAT for the paswword
   - OR Create and [add SSH Key](https://docs.github.com/en/enterprise-server@3.0/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 - `colcon`, the ROS2 build tool: `sudo apt install python3-colcon-common-extensions`
-- `rosdep`, the ROS dependency management tool: `sudo apt-get install python3-rosdep`
+- `rosdep`, the ROS dependency management tool: 
+    - Install: `sudo apt-get install python3-rosdep`
+    - Initialize with: `sudo rosdep init && rosdep update`
+
 - (Optional) [VSCode](https://code.visualstudio.com/download)
   - Download `.deb` file
   - Double click on the downloaded file and select install from the ubuntu software pop up window
