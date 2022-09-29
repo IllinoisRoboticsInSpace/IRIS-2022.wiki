@@ -5,11 +5,10 @@
 * For Arduino IDE 2: https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing
 
 ## Configuring for the Arduino Due
-* Follow this link to download the Due Board: https://www.arduino.cc/en/Guide/Cores
-* Download the Arduino SAM Boards (32-bit ARM Cortex-M3)
-* Select Due board in IDE by going to Tools > Boards
+* ~~Follow this link to download the Due Board: https://www.arduino.cc/en/Guide/Cores~~
+* ~~Download the Arduino SAM Boards (32-bit ARM Cortex-M3)~~
 * Make sure the Arduino is plugged into its programming port and select Due Programming Port under Tools > Port
-
+* If the Arduino SAM board Cors is not installed, click `yes` on the prompt to install it so you can program the Due
 ## Testing the Install
 * In the IDE, go to File > Examples > Basic > Blink
 * Press the Arrow button in the upper left hand corner to upload to the Arduino
